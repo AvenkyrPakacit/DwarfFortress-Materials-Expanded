@@ -6,3 +6,6 @@
 [EARLIEST_COMPATIBLE_DISPLAYED_VERSION:1.0.0]
 [AUTHOR:Avenkyr Pakacit]
 [DESCRIPTION:A material resource module.]
+[STEAM_TITLE:Dwarf Fortress Materials Expanded]
+[STEAM_TAG:material]
+[STEAM_FILE_ID:3742930533]
